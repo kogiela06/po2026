@@ -4,11 +4,9 @@ public class Position {
     private double x;
     private double y;
 
-    void aktualizujPozycje(double deltaX, double deltaY) {
-
-    }
-    public String getPozycje(){
-
+    public Position(double x, double y){
+    this.x = x;
+    this.y = y;
     }
 
     public void positionUpdate(double deltaX,double deltaY){
