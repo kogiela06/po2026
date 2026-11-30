@@ -30,7 +30,7 @@ public class CodingBatTest {
     @org.junit.Test
     public void wordLen() {
         CodingBat codingBat= new CodingBat();
-        assertEqu;
+        assertEquals;
     }
 
 }

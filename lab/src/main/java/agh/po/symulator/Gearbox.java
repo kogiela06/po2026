@@ -2,7 +2,8 @@ package agh.po.symulator;
 
 public class Gearbox extends Component{
     int currentGear;
-    int gearAmmount;
+    int gearCount;
+
 
     void gearUp(){
 
