@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="620.0" prefWidth="960.0" style="-fx-background-color: #e65d8f" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+
+    <center><Label text="Test" /></center>
+   <top>
+      <Accordion BorderPane.alignment="CENTER" />
+   </top>
+   <effect>
+      <ColorInput paint="#e65d8f"/>
+   </effect>
+</BorderPane>

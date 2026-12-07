@@ -5,8 +5,8 @@ public class Position {
     private double y;
 
     public Position(double x, double y){
-    this.x = x;
-    this.y = y;
+        this.x = x;
+        this.y = y;
     }
 
     public void positionUpdate(double deltaX,double deltaY){

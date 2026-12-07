@@ -15,7 +15,8 @@ public class Component {
     public void setModel(String model){
         this.model=model;
     }
-    public String getProducent(){
+    public String getProducent()
+    {
         return producent;
     }
     public void setProducent(String producent){

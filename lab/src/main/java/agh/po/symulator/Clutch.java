@@ -1,11 +1,15 @@
 package agh.po.symulator;
 
+
+
 public class Clutch extends Component{
-void stepOn(){
+    boolean stanSprzegla;
 
-}
-void stepOff(){
 
+    void wcisnij(){
+        stanSprzegla = true;
+    }
+    void zwolnij(){
+        stanSprzegla = true;
+    }
 }
-}
-
