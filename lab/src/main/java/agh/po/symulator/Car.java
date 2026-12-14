@@ -57,7 +57,28 @@ public class Car {
             gearbox.gearUp(); // dopasuj do swojej klasy Gearbox
         }
     }
-    void stop(){
+
+    public void zmniejszBieg() {
+        if (gearbox != null) {
+            gearbox.gearDown(); // dopasuj do swojej klasy Gearbox
+        }
+    }
+
+    public void wcisnijSprzeglo() {
+        if (clutch != null) {
+            clutch.wcisnij();
+        }
+    }
+
+    public void zwolnijSprzeglo() {
+        if (clutch != null) {
+            clutch.zwolnij();
+        }
+    }
+
+    public String getModel() {
+        return model;
+    }
 
     }
 }
