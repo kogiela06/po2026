@@ -1,8 +1,170 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.*?>
-<?import javafx.scene.effect.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="620.0" prefWidth="1050.0" fx:controller="agh.po.symulatorgui.SamochodController" xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml">
+   <left>
+      <VBox prefWidth="210.0" spacing="2.0" BorderPane.alignment="CENTER">
+         <!-- SEKCJA: SAMOCHÓD -->
+         <TitledPane animated="false" expanded="true" text="Samochód">
+            <content>
+               <GridPane hgap="6.0" vgap="6.0">
+                  <columnConstraints>
+                     <ColumnConstraints minWidth="72.0" prefWidth="78.0" />
+                     <ColumnConstraints hgrow="ALWAYS" minWidth="80.0" />
+                  </columnConstraints>
+                  <rowConstraints>
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="26.0" />
+                  </rowConstraints>
+                  <children>
+                     <Label text="Model" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                     <TextField fx:id="modelField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                     <Label text="Nr rejestracyjny" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                     <TextField fx:id="plateField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                     <Label text="Waga" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                     <TextField fx:id="carWeightField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                     <Label text="Prędkość" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                     <TextField fx:id="speedField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                     <HBox spacing="4.0" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="4">
+                        <children>
+                           <Button fx:id="turnOnButton" mnemonicParsing="false" text="Włącz" />
+                           <Button fx:id="turnOffButton" mnemonicParsing="false" text="Wyłącz" />
+                           <Button fx:id="extraButton" mnemonicParsing="false" text="Button" />
+                        </children>
+                     </HBox>
+                  </children>
+                  <padding>
+                     <Insets bottom="4.0" left="4.0" right="4.0" top="4.0" />
+                  </padding>
+               </GridPane>
+            </content>
+         </TitledPane>
+
+         <!-- SEKCJA: SKRZYNIA BIEGÓW -->
+         <TitledPane animated="false" expanded="true" text="Skrzynia Biegów">
+            <content>
+               <GridPane hgap="6.0" vgap="6.0">
+                  <columnConstraints>
+                     <ColumnConstraints minWidth="72.0" prefWidth="78.0" />
+                     <ColumnConstraints hgrow="ALWAYS" minWidth="80.0" />
+                  </columnConstraints>
+                  <rowConstraints>
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="26.0" />
+                  </rowConstraints>
+                  <children>
+                     <Label text="Nazwa" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                     <TextField fx:id="gearboxNameField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                     <Label text="Cena" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                     <TextField fx:id="gearboxPriceField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                     <Label text="Waga" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                     <TextField fx:id="gearboxWeightField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                     <Label text="Bieg" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                     <TextField fx:id="gearField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                     <HBox spacing="6.0" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="4">
+                        <children>
+                           <Button fx:id="gearUpButton" mnemonicParsing="false" text="Zwiększ bieg" />
+                           <Button fx:id="gearDownButton" mnemonicParsing="false" text="Zmniejsz bieg" />
+                        </children>
+                     </HBox>
+                  </children>
+                  <padding>
+                     <Insets bottom="4.0" left="4.0" right="4.0" top="4.0" />
+                  </padding>
+               </GridPane>
+            </content>
+         </TitledPane>
+
+         <!-- SEKCJA: SILNIK -->
+         <TitledPane animated="false" expanded="true" text="Silnik">
+            <content>
+               <GridPane hgap="6.0" vgap="6.0">
+                  <columnConstraints>
+                     <ColumnConstraints minWidth="72.0" prefWidth="78.0" />
+                     <ColumnConstraints hgrow="ALWAYS" minWidth="80.0" />
+                  </columnConstraints>
+                  <rowConstraints>
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="26.0" />
+                  </rowConstraints>
+                  <children>
+                     <Label text="Nazwa" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                     <TextField fx:id="engineNameField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                     <Label text="Cena" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                     <TextField fx:id="enginePriceField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                     <Label text="Waga" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                     <TextField fx:id="engineWeightField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                     <Label text="Obroty" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                     <TextField fx:id="rpmField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                     <HBox spacing="6.0" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="4">
+                        <children>
+                           <Button fx:id="gasButton" mnemonicParsing="false" text="Dodaj gazu" />
+                           <Button fx:id="brakeButton" mnemonicParsing="false" text="Ujmij gazu" />
+                        </children>
+                     </HBox>
+                  </children>
+                  <padding>
+                     <Insets bottom="4.0" left="4.0" right="4.0" top="4.0" />
+                  </padding>
+               </GridPane>
+            </content>
+         </TitledPane>
+
+         <!-- SEKCJA: SPRZĘGŁO -->
+         <TitledPane animated="false" expanded="true" text="Sprzęgło">
+            <content>
+               <GridPane hgap="6.0" vgap="6.0">
+                  <columnConstraints>
+                     <ColumnConstraints minWidth="72.0" prefWidth="78.0" />
+                     <ColumnConstraints hgrow="ALWAYS" minWidth="80.0" />
+                  </columnConstraints>
+                  <rowConstraints>
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="24.0" />
+                     <RowConstraints minHeight="26.0" />
+                  </rowConstraints>
+                  <children>
+                     <Label text="Nazwa" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                     <TextField fx:id="clutchNameField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
 
 <BorderPane prefHeight="620.0" prefWidth="960.0" style="-fx-background-color: #e65d8f" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
 
