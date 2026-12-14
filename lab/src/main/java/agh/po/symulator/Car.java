@@ -91,4 +91,7 @@ public class Car {
     public double getPredkosc() {
         return predkosc;
     }
-}
+
+    public boolean isWlaczony() {
+        return wlaczony;
+    }
