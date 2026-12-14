@@ -30,7 +30,13 @@ public class Car {
         }
     }
 
-    void start(){
+    public void stop() {
+        wlaczony = false;
+        predkosc = 0.0;
+        if (engine != null) {
+            engine.wylacz(); // dopasuj do metod w swojej klasie Engine
+        }
+    }
 
     }
     void stop(){
