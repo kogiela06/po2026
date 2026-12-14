@@ -34,7 +34,7 @@ public class Car {
         wlaczony = false;
         predkosc = 0.0;
         if (engine != null) {
-            engine.wylacz(); // dopasuj do metod w swojej klasie Engine
+            engine.stop();
         }
     }
 
