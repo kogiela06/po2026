@@ -26,7 +26,7 @@ public class Car {
     public void start() {
         wlaczony = true;
         if (engine != null) {
-            engine.wlacz(); // dopasuj do metod w swojej klasie Engine
+            engine.start();
         }
     }
 
