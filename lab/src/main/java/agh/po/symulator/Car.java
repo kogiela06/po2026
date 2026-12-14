@@ -38,6 +38,24 @@ public class Car {
         }
     }
 
+    public void dodajGazu() {
+        if (!wlaczony || engine == null) {
+            return;
+        }
+        engine.increase();
+    }
+
+    public void ujmijGazu() {
+        if (engine == null) {
+            return;
+        }
+        engine.decrease(); // lub zmniejszenie obrotów w Engine
+    }
+
+    public void zwiekszBieg() {
+        if (gearbox != null) {
+            gearbox.gearUp(); // dopasuj do swojej klasy Gearbox
+        }
     }
     void stop(){
 
