@@ -95,3 +95,16 @@ public class Car {
     public boolean isWlaczony() {
         return wlaczony;
     }
+
+    public Engine getEngine() {
+        return engine;
+    }
+
+    public Gearbox getGearbox() {
+        return gearbox;
+    }
+
+    public Clutch getClutch() {
+        return clutch;
+    }
+}

@@ -166,13 +166,56 @@
                      <Label text="Nazwa" GridPane.columnIndex="0" GridPane.rowIndex="0" />
                      <TextField fx:id="clutchNameField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
 
-<BorderPane prefHeight="620.0" prefWidth="960.0" style="-fx-background-color: #e65d8f" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+                     <Label text="Cena" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                     <TextField fx:id="clutchPriceField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
 
-    <center><Label text="Test" /></center>
-   <top>
-      <Accordion BorderPane.alignment="CENTER" />
-   </top>
-   <effect>
-      <ColorInput paint="#e65d8f"/>
-   </effect>
+                     <Label text="Waga" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                     <TextField fx:id="clutchWeightField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                     <Label text="Stan" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                     <TextField fx:id="clutchStateField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                     <HBox spacing="6.0" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="4">
+                        <children>
+                           <Button fx:id="pressClutchButton" mnemonicParsing="false" text="Naciśnij" />
+                           <Button fx:id="releaseClutchButton" mnemonicParsing="false" text="Zwolnij" />
+                        </children>
+                     </HBox>
+                  </children>
+                  <padding>
+                     <Insets bottom="4.0" left="4.0" right="4.0" top="4.0" />
+                  </padding>
+               </GridPane>
+            </content>
+         </TitledPane>
+      </VBox>
+   </left>
+
+   <!-- OBSZAR MAPY / SYMULACJI -->
+   <center>
+      <AnchorPane fx:id="mapPane" style="-fx-background-color: #90ee90;" BorderPane.alignment="CENTER">
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="8.0" AnchorPane.leftAnchor="250.0" AnchorPane.topAnchor="10.0">
+               <children>
+                  <Label text="Samochód:" />
+                  <ComboBox fx:id="carComboBox" prefWidth="140.0" />
+                  <Button fx:id="addCarButton" mnemonicParsing="false" text="Dodaj nowy" />
+                  <Button fx:id="deleteCarButton" mnemonicParsing="false" text="Usuń" />
+               </children>
+            </HBox>
+
+            <VBox fx:id="carMarkerBox" alignment="CENTER_LEFT" spacing="2.0" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="20.0">
+               <children>
+                  <Label text="Mapa" />
+                  <ImageView fx:id="carImageView" fitHeight="36.0" fitWidth="56.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@car.png" />
+                     </image>
+                  </ImageView>
+                  <Label fx:id="carMarkerLabel" text="Car" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </center>
 </BorderPane>
