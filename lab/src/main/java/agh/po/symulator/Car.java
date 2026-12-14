@@ -80,5 +80,15 @@ public class Car {
         return model;
     }
 
+    public String getNrRejestracyjny() {
+        return nrRejestracyjny;
+    }
+
+    public double getWaga() {
+        return waga;
+    }
+
+    public double getPredkosc() {
+        return predkosc;
     }
 }
